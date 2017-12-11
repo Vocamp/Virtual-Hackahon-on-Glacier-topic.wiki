@@ -137,6 +137,8 @@ A preliminary list includes:
 * Ruth Duerr (Ronin Institute)
 * Pier Buttigieg (Max Planck Institute for Marine Microbiology/HGF-MPG Group for Deep Sea Ecology & Technology, Bremen)
 * Kai Blumberg
-Samantha Arundel <sarundel@usgs
-Samanthan Arundel (USGS)
-Gaurav Sinha (Ohio University)
+* Samantha Arundel <sarundel@usgs
+* Samanthan Arundel (USGS)
+* Gaurav Sinha (Ohio University)
+* Nancy Wiegand (U of Wisconsin, Madison)
+
