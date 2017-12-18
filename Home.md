@@ -135,6 +135,7 @@ A preliminary list includes:
 * Dalia Varanka (USGS)
 * Boyan Brodaric (NRCan/RNCan)
 * Ruth Duerr (Ronin Institute)
+* Siri Jodha Khalsa (NSIDC)
 * Pier Buttigieg (Max Planck Institute for Marine Microbiology/HGF-MPG Group for Deep Sea Ecology & Technology, Bremen)
 * Kai Blumberg
 * Samantha Arundel <sarundel@usgs
