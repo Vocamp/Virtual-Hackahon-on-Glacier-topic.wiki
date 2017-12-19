@@ -138,7 +138,7 @@ A preliminary list includes:
 * Siri Jodha Khalsa (NSIDC)
 * Pier Buttigieg (Max Planck Institute for Marine Microbiology/HGF-MPG Group for Deep Sea Ecology & Technology, Bremen)
 * Kai Blumberg
-* Samantha Arundel <sarundel@usgs
+* Lewis John McGibbney (Jet Propulsion Laboratory) Pasadena, CA 
 * Samanthan Arundel (USGS)
 * Gaurav Sinha (Ohio University)
 * Nancy Wiegand (U of Wisconsin, Madison)
