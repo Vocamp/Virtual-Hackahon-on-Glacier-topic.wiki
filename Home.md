@@ -81,7 +81,7 @@ Our experience in past VoCamps has been that some sub or related problems come u
 ### Some existing sources of glacier related vocabulary:
 
 * GEMET: https://www.eionet.europa.eu/gemet/en/concept/15205
-* NSDID: http://nsidc.org/cryosphere/glaciers/
+* NSIDC: http://nsidc.org/cryosphere/glaciers/
 * Global Cryosphere Watch vocabulary: http://www.yamz.net/tag/gcw (thank you Ruth Duerr for this link)
 * Polar semantics: https://github.com/EnvironmentOntology/envo/releases/tag/v2017-04-15 (Thanks to Pier Luigi Buttigieg)
 * Planetary ecology to help coordinate with SWEET/ESIP: https://github.com/EnvironmentOntology/envo/releases/tag/v2017-08-22
