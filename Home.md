@@ -1,6 +1,7 @@
 # Welcome to the Virtual-Hackahon-on-Glacier-topic wiki!
 
 ## General 
+The  Virtual,VoCampHackahon on the Glacier topic is planned for Friday, Feb. 2nd, 2018. For updates etc. contact coordinator, Gary Berg-Cross (gbergcross@mail.com).
 
 This will be a virtual session with people collaborating for part of their day on a common vocabulary/ontology problem.
 We have now run a number of successful, physical meeting VoCamps in the past. These are relatively informal workshops to develop semantically sound vocabularies. One problem is that not everyone interested can attend. A number of us have decided to try an online version of these, somewhat in the Hackathon style of working intensely on a problem for a confined space of time.
@@ -87,7 +88,7 @@ Our experience in past VoCamps has been that some sub or related problems come u
 * Planetary ecology to help coordinate with SWEET/ESIP: https://github.com/EnvironmentOntology/envo/releases/tag/v2017-08-22
 
 ## 4 Preliminary Schedule
-We have had a series email exchanges and one conference call.  The next call will be:
+We have had a series email exchanges and 2 conference calls.  The latest call was:
 Time: Dec 18, 2017 4:30 PM Prague (10:30 AM Eastern US)
 
 Join from PC, Mac, Linux, iOS or Android: https://cuboulder.zoom.us/j/9155073453
@@ -117,7 +118,7 @@ Or an H.323/SIP room system:
 
 ## 5 Organizers 
 
-* Gary Berg-Cross (Ontolog Forum)
+* Gary Berg-Cross (Ontolog Forum) contact for information about this Virtual VoCamp at gbergcross@gmail.com
 * Torsten Hahmann (U of Maine)
 * Brandon Whitehead (CABI -Centre for Agriculture and Biosciences International)
 * Dalia Varanka (USGS)
