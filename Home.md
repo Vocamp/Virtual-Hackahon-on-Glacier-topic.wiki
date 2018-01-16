@@ -17,7 +17,7 @@ This is a virtual VoCamp so we will be using the Internet and associated applica
 
 ### 2.2 When
 
-We are aiming at a Friday in February. So far February 16th looks good, but we will access this as we go forward.
+Friday, February 2nd. 
 
 ### 2.3 How
 
