@@ -137,10 +137,11 @@ A preliminary list includes:
 * Boyan Brodaric (NRCan/RNCan)
 * Ruth Duerr (Ronin Institute)
 * Siri Jodha Khalsa (NSIDC)
-* Pier Buttigieg (Max Planck Institute for Marine Microbiology/HGF-MPG Group for Deep Sea Ecology & Technology, Bremen)
-* Kai Blumberg
+* Pier Buttigieg (Alfred-Wegener-Institut, Max Planck Institute for Marine Microbiology/HGF-MPG Group for Deep Sea Ecology & Technology, Bremen)
+* Kai Blumberg (Alfred-Wegener-Institut)
 * Lewis John McGibbney (Jet Propulsion Laboratory) Pasadena, CA 
 * Samanthan Arundel (USGS)
 * Gaurav Sinha (Ohio University)
 * Nancy Wiegand (U of Wisconsin, Madison)
+* Charles Vardemann (U of Notre Dame) 
 
