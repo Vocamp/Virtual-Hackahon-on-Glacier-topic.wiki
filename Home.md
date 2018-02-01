@@ -120,7 +120,7 @@ Or an H.323/SIP room system:
 
 * Gary Berg-Cross (Ontolog Forum) contact for information about this Virtual VoCamp at gbergcross@gmail.com
 * Torsten Hahmann (U of Maine)
-* Brandon Whitehead (CABI -Centre for Agriculture and Biosciences International)
+* [Brandon Whitehead](https://github.com/brandonnodnarb) (CABI -- Centre for Agriculture and Biosciences International)
 * Dalia Varanka (USGS)
 * Boyan Brodaric (NRCan/RNCan)
 * Ruth Duerr (Ronin Institute)
